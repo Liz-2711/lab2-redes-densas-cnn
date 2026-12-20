@@ -6,6 +6,7 @@
 
 # Entregables del Lab 2 que sí queremos versionar
 !.gitignore
+!README.md
 !informe.md
 !Lab2_DenseNet_CNN.ipynb
 !codigo_python/
